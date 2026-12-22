@@ -5,3 +5,4 @@ function TaskStatus({completed}){
         </div>
     )
 }
+export default TaskStatus;
